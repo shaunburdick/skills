@@ -116,7 +116,8 @@ Non-negotiables (full detail in the reference):
   no remote-URL rewrites, no git-crypt boundary crossings
 - ❌ NEVER read, print, or decrypt `.gitconfig.secret`, `.gnupg/`, or any
   `filter=git-crypt` file — reference them by path only
-- ✅ ALWAYS check `.gitattributes` for `git-crypt` entries before reading files
+- ✅ ALWAYS check `.gitattributes` for `git-crypt` entries before reading files —
+  only when the repository has one (`test -f .gitattributes`)
 
 ## AI Commit Attribution
 
